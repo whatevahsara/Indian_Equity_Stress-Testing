@@ -1,5 +1,5 @@
 # Beyond Historical Crises: An AI-Assisted Scenario Generation Framework for Stress-Testing Indian Equity Portfolios
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org/badge/github/1519002099.svg)](https://doi.org/10.5281/zenodo.25822510)
 
 This repository provides the computational replication package for the study *"Beyond Historical Crises: An AI-Assisted Scenario Generation Framework for Stress-Testing Indian Equity Portfolios Under Extreme Market Shocks."*
 
