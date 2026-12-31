@@ -1,0 +1,5 @@
+Method,VaR95,ES95,VaR99,ES99
+GARCH baseline,3.244,4.48,5.271,6.482
+Random benchmark,4.913,7.139,8.281,10.759
+LLM pilot,5.583,7.994,9.279,11.987
+Systematic direction,6.756,9.514,11.076,14.196
